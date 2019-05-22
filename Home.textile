@@ -1,0 +1,73 @@
+
+                                                                                                          SAGIREDDY V M S VARA PRASAD
+                                                                                                      E-Mail ID: manikanta.sagireddy@gmail.com
+                                                                                                              Phone: +91-9492948363
+			                                                                            
+
+A result-oriented professional, targeting challenging assignments in IT Operations as Associate Professional with an organization of high repute in IT industry
+
+PROFILE SUMMARY
+•	An ambitious and optimistic Engineer with 3.9 years hands on experience in the IT industry.
+•	Tremendous Problem-solving skills, leadership qualities, strong analytical and execution skills.
+•	Ability to work in tight schedules, mentor and team player towards interpersonal communication with ability to work in team and independently.
+•	Excellent verbal and written Communication, Strong experience interacting with clients, end-users, requirement gathering, understanding requirements, analyzing solutions.
+ORGANISATIONAL EXPERIENCE
+
+DXC Technology India Private Limited., as Associate Professional                                           since Dec2015
+Key Result Areas:
+•	Excellent working skills on NAGIOS, SMARTS, eHealth, Nimsoft, TAMIT/ITM, Application Support and IEM BigFix
+•	As part of Ansible project, well versed with server building, deploying new application/upgrading the current application using scripts and ansible playbooks.
+•	Good experience with cloud servers and solid working experience on various Network Management tools.
+                (eg. NetEISS, TACACS+, IPplan, Qip, NetSEC, Net Arikai, NetCM, Net DNS & Net Portal, etc.,) 
+•	Moderate skills on programing Scripting languages on SHELL, Python.
+•	Working experience on Docker, GitHub.
+•	Hands on experience in Databases like Oracle, MySQL.
+•	Working on SCRUM and Agile Methodology
+•	Data extraction as per client requirement
+•	Troubleshooted L3 application issues escalated from client side with RCA
+•	Good Team spirit and ability to understand and adapt to new technologies and environment
+•	Participated in Change/Incident Management.
+•	Implemented many changes and solved Incidents solely
+•	Worked and dealt with various teams for getting the results in place and on time
+•	Working as Shift Lead and team player
+•	As a Shift Lead responsible for dividing and following up work to deliver results on time
+•	Fixed all application/ tool related issues within the time frame
+Highlights:
+•	Provided solutions for critical, major and standard incidents
+•	Administered projects that included inter-disciplinary teams
+•	Got Three times Sport Award for the contribution to CSC Enterprise project
+•	Recognized as an SME for APAC region
+
+		IT SKILLS
+•	Linux/Unix/Windows platform	•	Monitoring Tools – NAGIOS/SMARTS/eHealth /Nimsoft/ ITM
+•	Basic Scripting languages(shell,python)	•	Service-Now, BMC Remedy
+•	Data extraction from DB	•	IBM BigFix
+•	Ansible	•	Docker
+•	SQL understanding	•	Cloud Technologies
+•	SCRUM environment
+•	Jira	•	ITIL v3 Foundation
+•	AWS CSA
+    
+		TECHNICAL LEARNINGS
+•	Unix Administration
+•	ITIL v.3 Foundation overview 
+•	EMC SMARTS Suite Fundamentals by DELL EMC.
+•	EMC SMARTS IP Manager Administrator by DELL EMC.
+•	EMC SMARTS Service Assurance Manager Administrator by DELL EMCs
+•	IS720G-IBM BigFix Platform Foundation from Global Knowledge.
+•	CA Nimsoft overview  
+•	Trained for Service-Now Admin.
+•	Trained on AWS Certified Solution Architect.
+ACADEMIC DETAILS
+
+•	Diploma in Computer Engineering with 65.2%		
+SCET, Andhra Pradesh
+•	10th with 76.8%												
+Z.P. High School, Battelanka, Andhra Pradesh
+
+PERSONAL DETAILS
+
+Date of Birth:		20th August 1995
+Languages Known:	English, Hindi and Telugu	
+Permanent Address:	D. No. : 7-41, Rekhapallivari Palem, Sankaraguptham Village, Malikipuram Mandal, East Goavari District-533250, Andhra Pradesh
+Current Address:	Flat no-203, Sri Krishna Dham Apartment, Sri Krishna Nagar, Yousufguda Post, Hyderabad -500045, Telangana
